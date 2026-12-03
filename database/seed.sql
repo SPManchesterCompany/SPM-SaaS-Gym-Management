@@ -1,0 +1,10 @@
+-- IronWorks Gym — seed summary (executed by backend/src/seed.js from seed-data.js)
+-- Staff: manager@ironworksgym.co.uk / Manage2026! (manager),
+--        desk@ironworksgym.co.uk / Desk2026! (reception),
+--        dee@ironworksgym.co.uk / Coach2026! (trainer, linked to Dee Okafor)
+-- Catalogue: 12 class types, 4 trainers, 3 plans (Off-Peak £29, All Access £42,
+-- All Access + Coaching £79 per month).
+-- Programme: rolling 14 days generated from the 18-session weekly template (36 sessions).
+-- Members: 8 seeded members, each with an active membership and a paid payment.
+-- Bookings: next Olympic Lifting session filled to 5 of 6, 1 member waitlisted.
+-- Workouts: 8 log entries across 5 members (progress totals derive from these).

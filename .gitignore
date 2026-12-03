@@ -1,0 +1,78 @@
+# ============================================================
+# IronWorks Gym Management SaaS — .gitignore
+# Built by SPManchester Private Limited (https://spmanchester.com)
+# ============================================================
+
+# --- Environment & secrets ---
+.env
+.env.local
+.env.*.local
+
+# --- SQLite database files ---
+*.sqlite
+*.sqlite3
+*.sqlite-shm
+*.sqlite-wal
+*.db
+backend/data/
+
+# --- Node.js ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+package-lock.json
+yarn.lock
+
+# --- OS artefacts ---
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V500
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# --- Editors & IDEs ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+*.bak
+*.orig
+
+# --- Build outputs ---
+dist/
+build/
+out/
+.cache/
+tmp/
+temp/
+
+# --- Logs ---
+logs/
+*.log
+npm-debug.log*
+
+# --- Coverage ---
+coverage/
+.nyc_output/
+
+# --- Temporary test databases ---
+/tmp/*.sqlite
+/tmp/*.sqlite-shm
+/tmp/*.sqlite-wal

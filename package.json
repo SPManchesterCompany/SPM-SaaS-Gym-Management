@@ -1,0 +1,43 @@
+{
+  "name": "spm-saas-gym-management",
+  "version": "1.0.0",
+  "description": "IronWorks Gym — Member & Class Management SaaS: capacity-safe bookings, automatic waitlist promotion, trainer clash protection, memberships & payments, member progress. Zero-dependency Node.js backend + Vanilla JS web dashboard. Built by SPManchester Private Limited.",
+  "author": "SPManchester Private Limited <info@spmanchester.com> (https://spmanchester.com)",
+  "license": "MIT",
+  "homepage": "https://github.com/serviceprovidermanchester/spm-saas-gym-management#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/serviceprovidermanchester/spm-saas-gym-management.git"
+  },
+  "bugs": {
+    "url": "https://github.com/serviceprovidermanchester/spm-saas-gym-management/issues",
+    "email": "info@spmanchester.com"
+  },
+  "keywords": [
+    "gym-management",
+    "saas",
+    "nodejs",
+    "sqlite",
+    "rest-api",
+    "class-booking",
+    "waitlist",
+    "membership",
+    "fitness",
+    "manchester",
+    "spmanchester",
+    "zero-dependencies",
+    "web-dashboard"
+  ],
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "type": "commonjs",
+  "main": "backend/src/server.js",
+  "scripts": {
+    "start": "node backend/src/server.js",
+    "seed": "node backend/src/seed.js",
+    "check": "node --check backend/src/server.js && node --check backend/src/app.js && node --check backend/src/db.js && node --check backend/src/seed.js && node --check backend/src/seed-data.js",
+    "test": "DB_PATH=/tmp/iw-test.sqlite PORT=4299 node backend/src/server.js & sleep 1 && BASE=http://localhost:4299 node tests/run-tests.js; kill %1",
+    "verify": "node tests/run-tests.js"
+  }
+}
